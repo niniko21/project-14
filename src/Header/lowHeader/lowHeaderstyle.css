@@ -1,0 +1,35 @@
+.lowHeader{
+    display: flex;
+width: 100%;
+justify-content: center;
+background: #183F62;
+}
+
+.lowHeader-ul{
+height: 55px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+max-width: 1440px;
+width: 100%;
+padding: 0 72px;
+
+}
+
+.lowHeader-ul li{
+    list-style: none;
+    color: #FAFAFA;
+
+}
+
+
+
+@media(max-width: 1000px){
+    .lowHeader {
+      display: none;
+    }
+
+
+  }
+
+  

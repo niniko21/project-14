@@ -1,0 +1,158 @@
+.lowerBlock{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.lowerBlockConteiner{
+    
+    width: 100%;
+    max-width: 1440px;
+    padding: 0 72px;
+    display: flex;
+  justify-content: space-between;
+}
+
+.leftBlock{
+width: 100%;
+  max-width:639px;
+  height:760px;
+display: flex;
+flex-direction: column;
+justify-content: space-between;
+
+}
+
+
+
+.left-under-conteriner{
+    display: flex;
+    justify-content: space-between;
+}
+
+.aboutUs{
+
+    width: 100%;
+    height: 237px;
+    padding: 16px;
+    background: #27272A;
+    border-radius: 8px;
+}
+
+.aboutUs h2{
+    font-size: 24px;
+    color: #FAFAFA;
+    
+}
+
+.aboutUs p{
+    margin-top: 15px;
+    font-size: 16px;
+    color: #D4D4D8;
+}
+
+
+.contactItems{
+    background: #FAFAFA;
+    width: 310px;
+    height: 237px;
+    border-radius: 8px;
+    padding: 16px;
+
+}
+
+.contactsImgs{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  
+ 
+
+}
+.contacts{
+    margin-top: 65px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.SocialMediaContainer{
+    display: flex;
+    flex-wrap: wrap;
+    width: 310px;
+    gap: 24px;
+    
+}
+
+.contactsMainBlock{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+
+.rightBlock{
+     width: 100%;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    max-width:639px;
+    height:760px;
+
+}
+
+.rightUnderConteiner{
+    display: flex;
+    justify-content: space-between;
+
+}
+
+
+
+.rightUpperBlock{
+
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.csrBlock{
+    width: 310px;
+    height: 237px;
+    padding: 16px;
+    background: #FAFAFA;
+    border-radius: 8px;
+}
+
+.carierBlock{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    padding: 16px;
+    height: 237px;
+    background: #27272A;
+    border-radius: 8px;
+}
+
+.carierBlock h2{
+    font-size: 24px;
+    color: #FAFAFA;
+}
+
+.carierBlock p{
+
+    font-size: 16px;
+    color: #D4D4D8;
+}
+
+.carierBlock button{
+    background: #1C75BC;
+    color: #FAFAFA;
+    width: 156px;
+    height: 44px;
+    border-radius: 8px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+

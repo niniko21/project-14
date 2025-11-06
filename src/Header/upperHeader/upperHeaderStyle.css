@@ -1,0 +1,63 @@
+
+.upperheader{
+     width: 100%;
+    display: flex;
+justify-content: center;
+}
+
+.upperheader-block{
+max-width: 1440px;
+width: 100%;
+display: flex;
+justify-content: space-between;
+align-items: center;
+height: 91px;
+padding: 0 72px;
+
+}
+
+.BTNitems{
+    display: flex;
+    gap: 24px;
+    align-items: center;
+
+}
+.BTNitems button {
+    border: none;
+    background: none;
+    color: #D4D4D8;
+    font-size: 16px;
+     padding: 10px 24px 10px 24px;
+
+}
+.BTNitems button:hover {
+    cursor: pointer;
+    background: #164A76;
+    border-radius: 24px;
+   
+}
+
+.logo {
+    width:74px;
+    height: 59px;
+}
+.menuburger{
+  display: none;
+}
+
+
+
+
+@media(max-width: 1000px){
+    .menuburger {
+ display: block;
+    }
+    
+  }
+
+@media (max-width: 650px){
+    .upperHeaderBtn {
+      display: none;
+    }
+  }
+  
